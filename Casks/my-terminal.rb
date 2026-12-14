@@ -1,6 +1,6 @@
 cask "my-terminal" do
-  version "1.0.5"
-  sha256 "44dbe32ff5a3abcbaf6a31710c4a651ed7c2e640a58dd525d645732a4576ae5b"
+  version "1.0.6"
+  sha256 "8175377433c94da0a3495299df675471e6b98db57bc99c3d55926800a2446b49"
 
   url "https://github.com/smerticariu/smerticariu.github.io/releases/download/my-terminal-v#{version}/MyTerminal-#{version}.dmg"
   name "My Terminal"
